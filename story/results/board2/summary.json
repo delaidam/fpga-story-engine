@@ -1,0 +1,81 @@
+{
+ "link": "COM4",
+ "checks": [
+  [
+   "ping and memory ready",
+   true,
+   ""
+  ],
+  [
+   "image load and CRC",
+   true,
+   "37.5 s, 9cea5d6c"
+  ],
+  [
+   "story 200 tokens equal to the model",
+   false,
+   "first difference 0"
+  ],
+  [
+   "all 512 logits at 200 steps",
+   false,
+   "102400 values, 102600 mismatches"
+  ],
+  [
+   "prompt \"Once upon a time\"",
+   false,
+   "200 tokens"
+  ],
+  [
+   "prompt \"One day, a little cat\"",
+   false,
+   "200 tokens"
+  ],
+  [
+   "prompt \"Tom and his dog went to the big forest because\"",
+   false,
+   "200 tokens"
+  ],
+  [
+   "long story to 511 tokens",
+   false,
+   "511 tokens, last position 510, 206068043 clocks"
+  ],
+  [
+   "wrong checksum refused",
+   true,
+   ""
+  ],
+  [
+   "block write refused while running",
+   true,
+   ""
+  ],
+  [
+   "abort",
+   true,
+   "reason 4"
+  ],
+  [
+   "story after abort",
+   false,
+   ""
+  ],
+  [
+   "repeated stories",
+   false,
+   "0 of 50 identical, clocks 41756601 to 41756990"
+  ],
+  [
+   "CRC of the image at the end",
+   true,
+   "9cea5d6c"
+  ]
+ ],
+ "started": "2026-12-25 10:36:15",
+ "story": "\n<s>\n\n<s>\n\n<s>\n\n<s>\n\n<s>\n\n<s>\n\n<s>\n\n<s>\n\n<s>\n\n<s>\n\n<s>\n\n<s>\n\n<s>\n\n<s>\n\n<s>\n\n<s>\n\n<s>\n\n<s>\n\n<s>\n\n<s>\n\n<s>\n\n<s>\n\n<s>\n\n<s>\n\n<s>\n\n<s>\n\n<s>\n\n<s>\n\n<s>\n\n<s>\n\n<s>\n\n<s>\n\n<s>\n\n<s>\n\n<s>\n\n<s>\n\n<s>\n\n<s>\n\n<s>\n\n<s>\n\n<s>\n\n<s>\n\n<s>\n\n<s>\n\n<s>\n\n<s>\n\n<s>\n\n<s>\n\n<s>\n\n<s>\n\n<s>\n\n<s>\n\n<s>\n\n<s>\n\n<s>\n\n<s>\n\n<s>\n\n<s>\n\n<s>\n\n<s>\n\n<s>\n\n<s>\n\n<s>\n\n<s>\n\n<s>\n\n<s>\n\n<s>\n\n<s>\n\n<s>\n\n<s>\n\n<s>\n\n<s>\n\n<s>\n\n<s>\n\n<s>\n\n<s>\n\n<s>\n\n<s>\n\n<s>\n\n<s>\n\n<s>\n\n<s>\n\n<s>\n\n<s>\n\n<s>\n\n<s>\n\n<s>\n\n<s>\n\n<s>\n\n<s>\n\n<s>\n\n<s>\n\n<s>\n\n<s>\n\n<s>\n\n<s>\n\n<s>\n\n<s>\n\n<s>\n\n<s>\n\n<s>\n\n<s>\n\n<s>\n\n<s>\n\n<s>\n\n<s>\n\n<s>\n\n<s>\n\n<s>\n\n<s>\n\n<s>\n\n<s>\n\n<s>\n\n<s>\n\n<s>\n\n<s>\n\n<s>\n\n<s>\n\n<s>\n\n<s>\n\n<s>\n\n<s>\n\n<s>\n\n<s>\n\n<s>\n\n<s>\n\n<s>\n\n<s>\n\n<s>\n\n<s>\n\n<s>\n\n<s>\n\n<s>\n\n<s>\n\n<s>\n\n<s>\n\n<s>\n\n<s>\n\n<s>\n\n<s>\n\n<s>\n\n<s>\n\n<s>\n\n<s>\n\n<s>\n\n<s>\n\n<s>\n\n<s>\n\n<s>\n\n<s>\n\n<s>\n\n<s>\n\n<s>\n\n<s>\n\n<s>\n\n<s>\n\n<s>\n\n<s>\n\n<s>\n\n<s>\n\n<s>\n\n<s>\n\n<s>\n\n<s>\n\n<s>\n\n<s>\n\n<s>\n\n<s>\n\n<s>\n\n<s>\n\n<s>\n\n<s>\n\n<s>\n\n<s>\n\n<s>\n\n<s>\n\n<s>\n\n<s>\n\n<s>\n\n<s>\n\n<s>\n\n<s>\n\n<s>\n\n<s>\n\n<s>\n\n<s>\n\n<s>\n\n<s>\n\n<s>\n\n<s>\n\n<s>\n\n<s>\n\n<s>\n\n<s>\n\n<s>\n\n<s>\n\n<s>\n\n<s>\n\n<s>\n",
+ "clocks_200": 41756757,
+ "wall_200_s": 0.7648835182189941,
+ "clocks_511": 206068043,
+ "passed": false
+}

@@ -1,0 +1,228 @@
+{
+ "stages": "ping,sweep",
+ "port": "COM4",
+ "phase_requested": null,
+ "ping": {
+  "raw": "5a000153445201eb",
+  "ok": true
+ },
+ "ready_status": {
+  "raw": "5a00030500000001000500000000000e",
+  "phase": 5
+ },
+ "sweep": [
+  {
+   "phase": 0,
+   "set_status": 0,
+   "ready": true,
+   "phase_reported": 0,
+   "errors": 1308270,
+   "first_addr": 0,
+   "first_exp": 0,
+   "first_got": 921960447,
+   "verdict": "FAIL",
+   "problems": [
+    "ERRORS: 1308270 (first at 0x000000 expected 00000000 read 36F3FFFF, xor 36F3FFFF)"
+   ]
+  },
+  {
+   "phase": 1,
+   "set_status": 0,
+   "ready": true,
+   "phase_reported": 1,
+   "errors": 8357,
+   "first_addr": 0,
+   "first_exp": 0,
+   "first_got": 4294967295,
+   "verdict": "FAIL",
+   "problems": [
+    "ERRORS: 8357 (first at 0x000000 expected 00000000 read FFFFFFFF, xor FFFFFFFF)"
+   ]
+  },
+  {
+   "phase": 2,
+   "set_status": 0,
+   "ready": true,
+   "phase_reported": 2,
+   "errors": 8081,
+   "first_addr": 0,
+   "first_exp": 0,
+   "first_got": 2096383,
+   "verdict": "FAIL",
+   "problems": [
+    "ERRORS: 8081 (first at 0x000000 expected 00000000 read 001FFCFF, xor 001FFCFF)"
+   ]
+  },
+  {
+   "phase": 3,
+   "set_status": 0,
+   "ready": true,
+   "phase_reported": 3,
+   "errors": 1969,
+   "first_addr": 249,
+   "first_exp": 249,
+   "first_got": 248,
+   "verdict": "FAIL",
+   "problems": [
+    "ERRORS: 1969 (first at 0x0000F9 expected 000000F9 read 000000F8, xor 00000001)"
+   ]
+  },
+  {
+   "phase": 4,
+   "set_status": 0,
+   "ready": true,
+   "phase_reported": 4,
+   "errors": 0,
+   "first_addr": 0,
+   "first_exp": 0,
+   "first_got": 0,
+   "verdict": "PASS",
+   "problems": []
+  },
+  {
+   "phase": 5,
+   "set_status": 0,
+   "ready": true,
+   "phase_reported": 5,
+   "errors": 0,
+   "first_addr": 0,
+   "first_exp": 0,
+   "first_got": 0,
+   "verdict": "PASS",
+   "problems": []
+  },
+  {
+   "phase": 6,
+   "set_status": 0,
+   "ready": true,
+   "phase_reported": 6,
+   "errors": 0,
+   "first_addr": 0,
+   "first_exp": 0,
+   "first_got": 0,
+   "verdict": "PASS",
+   "problems": []
+  },
+  {
+   "phase": 7,
+   "set_status": 0,
+   "ready": true,
+   "phase_reported": 7,
+   "errors": 0,
+   "first_addr": 0,
+   "first_exp": 0,
+   "first_got": 0,
+   "verdict": "PASS",
+   "problems": []
+  },
+  {
+   "phase": 8,
+   "set_status": 0,
+   "ready": true,
+   "phase_reported": 8,
+   "errors": 0,
+   "first_addr": 0,
+   "first_exp": 0,
+   "first_got": 0,
+   "verdict": "PASS",
+   "problems": []
+  },
+  {
+   "phase": 9,
+   "set_status": 0,
+   "ready": true,
+   "phase_reported": 9,
+   "errors": 0,
+   "first_addr": 0,
+   "first_exp": 0,
+   "first_got": 0,
+   "verdict": "PASS",
+   "problems": []
+  },
+  {
+   "phase": 10,
+   "set_status": 0,
+   "ready": true,
+   "phase_reported": 10,
+   "errors": 1179654,
+   "first_addr": 0,
+   "first_exp": 0,
+   "first_got": 262143,
+   "verdict": "FAIL",
+   "problems": [
+    "ERRORS: 1179654 (first at 0x000000 expected 00000000 read 0003FFFF, xor 0003FFFF)"
+   ]
+  },
+  {
+   "phase": 11,
+   "set_status": 0,
+   "ready": true,
+   "phase_reported": 11,
+   "errors": 1310719,
+   "first_addr": 0,
+   "first_exp": 0,
+   "first_got": 4294967295,
+   "verdict": "FAIL",
+   "problems": [
+    "ERRORS: 1310719 (first at 0x000000 expected 00000000 read FFFFFFFF, xor FFFFFFFF)"
+   ]
+  },
+  {
+   "phase": 12,
+   "set_status": 0,
+   "ready": true,
+   "phase_reported": 12,
+   "errors": 1310719,
+   "first_addr": 0,
+   "first_exp": 0,
+   "first_got": 4294967295,
+   "verdict": "FAIL",
+   "problems": [
+    "ERRORS: 1310719 (first at 0x000000 expected 00000000 read FFFFFFFF, xor FFFFFFFF)"
+   ]
+  },
+  {
+   "phase": 13,
+   "set_status": 0,
+   "ready": true,
+   "phase_reported": 13,
+   "errors": 1310719,
+   "first_addr": 0,
+   "first_exp": 0,
+   "first_got": 4294967295,
+   "verdict": "FAIL",
+   "problems": [
+    "ERRORS: 1310719 (first at 0x000000 expected 00000000 read FFFFFFFF, xor FFFFFFFF)"
+   ]
+  },
+  {
+   "phase": 14,
+   "set_status": 0,
+   "ready": true,
+   "phase_reported": 14,
+   "errors": 1310719,
+   "first_addr": 0,
+   "first_exp": 0,
+   "first_got": 4294967295,
+   "verdict": "FAIL",
+   "problems": [
+    "ERRORS: 1310719 (first at 0x000000 expected 00000000 read FFFFFFFF, xor FFFFFFFF)"
+   ]
+  },
+  {
+   "phase": 15,
+   "set_status": 0,
+   "ready": true,
+   "phase_reported": 15,
+   "errors": 1310719,
+   "first_addr": 0,
+   "first_exp": 0,
+   "first_got": 4294967295,
+   "verdict": "FAIL",
+   "problems": [
+    "ERRORS: 1310719 (first at 0x000000 expected 00000000 read FFFFFFFF, xor FFFFFFFF)"
+   ]
+  }
+ ],
+ "verdict": "PASS"
+}

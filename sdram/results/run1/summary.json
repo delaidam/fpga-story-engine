@@ -1,0 +1,14 @@
+{
+ "stages": "ping",
+ "port": "COM4",
+ "phase_requested": null,
+ "ping": {
+  "raw": "5a000153445201eb",
+  "ok": true
+ },
+ "ready_status": {
+  "raw": "5a000301000000000004000000000008",
+  "phase": 4
+ },
+ "verdict": "FAIL"
+}

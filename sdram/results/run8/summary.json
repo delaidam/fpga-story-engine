@@ -1,0 +1,77 @@
+{
+ "stages": "ping,block,full",
+ "port": "COM4",
+ "phase_requested": 5,
+ "ping": {
+  "raw": "5a000153445201eb",
+  "ok": true
+ },
+ "set_phase_status": 0,
+ "ready_status": {
+  "raw": "5a000301000000000005000000000009",
+  "phase": 5
+ },
+ "block": {
+  "blocks": 141,
+  "words_written": 5247,
+  "distinct_words": 5178,
+  "mismatches_first_read": [],
+  "n_mismatch_first": 0,
+  "n_mismatch_retention_block0": 0,
+  "n_mismatch_after_12s": 0,
+  "mismatch_after_12s_detail": [],
+  "retention_seconds_since_first_read": 12.000425100326538,
+  "protocol_controls": {
+   "read past end status": 3,
+   "bad checksum status": 1,
+   "unknown command status": 2,
+   "set phase 16 status": 3,
+   "ok": true
+  },
+  "byte_masks": "not offered by the host block commands (all four lanes always written)",
+  "boundaries": [
+   "addr 0",
+   "224..287 crosses a 256-word page",
+   "480..543 crosses bank 1 to 2",
+   "992..1055 crosses bank 3 to row+1 bank 0",
+   "last 64 words",
+   "last word"
+  ],
+  "verdict": "PASS"
+ },
+ "full": [
+  {
+   "nblk": 8192,
+   "patterns": 5,
+   "words_expected_per_direction": 10485760,
+   "wait_units": 0,
+   "problems": [],
+   "done": true,
+   "running": false,
+   "pass_cnt": 1,
+   "errors": 0,
+   "errors_status": 0,
+   "first_addr": 0,
+   "first_exp": 0,
+   "first_got": 0,
+   "cyc_w": 10768149,
+   "cyc_r": 10740226,
+   "wpc_w": 0.9737755300377066,
+   "wpc_r": 0.9763072024741379,
+   "verdict": "PASS",
+   "block_access_refused_while_running": null,
+   "pc_seconds_start_to_done_seen": 0.5094976425170898,
+   "clock": {
+    "total_clocks": 21508385,
+    "pc_seconds": 0.5094976425170898,
+    "f_est_hz": 42214886.203871995,
+    "ratio_to_54MHz": 0.7817571519235554,
+    "note": "PC time = start reply received to done seen (poll 0.25 s, status reply 1.4 ms): about +-0.3 s"
+   },
+   "MBps_write": 210.3355144881446,
+   "MBps_read": 210.8823557344138,
+   "index": 0
+  }
+ ],
+ "verdict": "PASS"
+}

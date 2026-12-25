@@ -1,0 +1,81 @@
+{
+ "link": "COM4",
+ "checks": [
+  [
+   "ping and memory ready",
+   true,
+   ""
+  ],
+  [
+   "image load and CRC",
+   true,
+   "37.5 s, 9cea5d6c"
+  ],
+  [
+   "story 200 tokens equal to the model",
+   true,
+   "first difference None"
+  ],
+  [
+   "all 512 logits at 200 steps",
+   true,
+   "102400 values, 0 mismatches"
+  ],
+  [
+   "prompt \"Once upon a time\"",
+   true,
+   "200 tokens"
+  ],
+  [
+   "prompt \"One day, a little cat\"",
+   true,
+   "200 tokens"
+  ],
+  [
+   "prompt \"Tom and his dog went to the big forest because\"",
+   true,
+   "200 tokens"
+  ],
+  [
+   "long story to 511 tokens",
+   true,
+   "511 tokens, last position 510, 206068021 clocks"
+  ],
+  [
+   "wrong checksum refused",
+   true,
+   ""
+  ],
+  [
+   "block write refused while running",
+   true,
+   ""
+  ],
+  [
+   "abort",
+   true,
+   "reason 4"
+  ],
+  [
+   "story after abort",
+   true,
+   ""
+  ],
+  [
+   "repeated stories",
+   true,
+   "50 of 50 identical, clocks 41756590 to 41756980"
+  ],
+  [
+   "CRC of the image at the end",
+   true,
+   "9cea5d6c"
+  ]
+ ],
+ "started": "2026-12-25 10:42:52",
+ "story": " Once upon a time, there was a little girl named Lily. She loved to play outside in the park. One day, she saw a big, red ball. She wanted to play with it, but it was too high.\nLily's mommy told her that she couldn't find it. Lily wanted to help her mommy, so she took a bite of the ball. She put the ball in the box and put it in her back. But then, she saw a big ball. She was sad because she wanted to play with it.\nLily's mommy said, \"Don't worry, Lily. We can help you.\" Lily was happy and said, \"Yes,",
+ "clocks_200": 41756781,
+ "wall_200_s": 0.7814891338348389,
+ "clocks_511": 206068021,
+ "passed": true
+}

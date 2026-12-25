@@ -1,0 +1,5 @@
+numpy
+pyserial
+# only for training the digit demo
+torch
+scikit-learn

@@ -1,0 +1,381 @@
+{
+ "float_loss": 1.304060681095582,
+ "tokens": 4990,
+ "float_greedy_text": "Once upon a time, there was a little girl named Lily. She loved to play outside in the park. One day, she saw a big, red ball. She wanted to play with it, but it was too high.<0x0A>Lily's mom said, \"Lily, let's go to the park.\" Lily was sad and didn't know what to do. She said, \"I want to play with your ball, but I can't find it.\"<0x0A>Lily was sad and didn't know what to do. She said, \"I'm sorry, Lily. I didn't know what to do.\"<0x0A>Lily didn't want to help her mom, so she",
+ "runs": [
+  {
+   "package": "model_int.npz",
+   "loss": 1.3126586247807221,
+   "agree": 0.9537074148296594,
+   "tokens": 4990,
+   "greedy_tokens": 200,
+   "greedy_same_prefix": 68,
+   "kv_bytes": 327680,
+   "table_bytes": {
+    "rsqrt": 2048,
+    "exp_int": 32,
+    "exp_frac": 2048,
+    "silu": 2050,
+    "rope_cos": 4096,
+    "rope_sin": 4096
+   },
+   "table_total_bytes": 14370,
+   "paper_bound_bits": {
+    "wq": 28,
+    "wk": 28,
+    "wv": 27,
+    "wo": 27,
+    "w1": 28,
+    "w2": 29,
+    "w3": 27,
+    "emb": 27
+   },
+   "accumulators": {
+    "g": {
+     "declared": 16,
+     "observed": 15
+    },
+    "g.acc": {
+     "declared": 31,
+     "observed": 23
+    },
+    "h1": {
+     "declared": 16,
+     "observed": 15
+    },
+    "h1.n": {
+     "declared": 16,
+     "observed": 16
+    },
+    "h1.ss": {
+     "declared": 37,
+     "observed": 29
+    },
+    "h2": {
+     "declared": 16,
+     "observed": 15
+    },
+    "h2.n": {
+     "declared": 16,
+     "observed": 16
+    },
+    "h2.ss": {
+     "declared": 37,
+     "observed": 29
+    },
+    "hf": {
+     "declared": 16,
+     "observed": 15
+    },
+    "hf.n": {
+     "declared": 16,
+     "observed": 16
+    },
+    "hf.ss": {
+     "declared": 37,
+     "observed": 29
+    },
+    "hu": {
+     "declared": 16,
+     "observed": 15
+    },
+    "k": {
+     "declared": 16,
+     "observed": 15
+    },
+    "kp": {
+     "declared": 16,
+     "observed": 15
+    },
+    "kp.acc": {
+     "declared": 31,
+     "observed": 23
+    },
+    "logits": {
+     "declared": 31,
+     "observed": 21
+    },
+    "o": {
+     "declared": 16,
+     "observed": 15
+    },
+    "o.acc": {
+     "declared": 32,
+     "observed": 30
+    },
+    "q": {
+     "declared": 16,
+     "observed": 15
+    },
+    "qp": {
+     "declared": 16,
+     "observed": 15
+    },
+    "qp.acc": {
+     "declared": 31,
+     "observed": 23
+    },
+    "score": {
+     "declared": 35,
+     "observed": 28
+    },
+    "silu": {
+     "declared": 16,
+     "observed": 15
+    },
+    "sm.d": {
+     "declared": 36,
+     "observed": 27
+    },
+    "sm.e": {
+     "declared": 16,
+     "observed": 16
+    },
+    "sm.num": {
+     "declared": 40,
+     "observed": 31
+    },
+    "sm.p": {
+     "declared": 16,
+     "observed": 16
+    },
+    "sm.z": {
+     "declared": 25,
+     "observed": 22
+    },
+    "u": {
+     "declared": 16,
+     "observed": 15
+    },
+    "u.acc": {
+     "declared": 31,
+     "observed": 23
+    },
+    "v": {
+     "declared": 16,
+     "observed": 15
+    },
+    "v.acc": {
+     "declared": 31,
+     "observed": 22
+    },
+    "w2": {
+     "declared": 17,
+     "observed": 15
+    },
+    "w2.acc": {
+     "declared": 31,
+     "observed": 22
+    },
+    "wo": {
+     "declared": 17,
+     "observed": 13
+    },
+    "wo.acc": {
+     "declared": 31,
+     "observed": 23
+    },
+    "x0": {
+     "declared": 16,
+     "observed": 12
+    },
+    "xa": {
+     "declared": 16,
+     "observed": 15
+    },
+    "xf": {
+     "declared": 16,
+     "observed": 15
+    }
+   },
+   "greedy_text": "Once upon a time, there was a little girl named Lily. She loved to play outside in the park. One day, she saw a big, red ball. She wanted to play with it, but it was too high.<0x0A>Lily's mommy told her that she couldn't find it. Lily wanted to help her mommy, so she took a bite of the ball. She put the ball in the box and put it in her back. But then, she saw a big ball. She was sad because she wanted to play with it.<0x0A>Lily's mommy said, \"Don't worry, Lily. We can help you.\" Lily was happy and said, \"Yes,"
+  },
+  {
+   "package": "model_int_kv8.npz",
+   "loss": 1.3224997514356336,
+   "agree": 0.9326653306613226,
+   "tokens": 4990,
+   "greedy_tokens": 200,
+   "greedy_same_prefix": 21,
+   "kv_bytes": 163840,
+   "table_bytes": {
+    "rsqrt": 2048,
+    "exp_int": 32,
+    "exp_frac": 512,
+    "silu": 2050,
+    "rope_cos": 4096,
+    "rope_sin": 4096
+   },
+   "table_total_bytes": 12834,
+   "paper_bound_bits": {
+    "wq": 28,
+    "wk": 28,
+    "wv": 27,
+    "wo": 27,
+    "w1": 28,
+    "w2": 29,
+    "w3": 27,
+    "emb": 27
+   },
+   "accumulators": {
+    "g": {
+     "declared": 16,
+     "observed": 16
+    },
+    "g.acc": {
+     "declared": 31,
+     "observed": 24
+    },
+    "h1": {
+     "declared": 16,
+     "observed": 16
+    },
+    "h1.n": {
+     "declared": 16,
+     "observed": 16
+    },
+    "h1.ss": {
+     "declared": 37,
+     "observed": 31
+    },
+    "h2": {
+     "declared": 16,
+     "observed": 16
+    },
+    "h2.n": {
+     "declared": 16,
+     "observed": 16
+    },
+    "h2.ss": {
+     "declared": 37,
+     "observed": 31
+    },
+    "hf": {
+     "declared": 16,
+     "observed": 16
+    },
+    "hf.n": {
+     "declared": 16,
+     "observed": 16
+    },
+    "hf.ss": {
+     "declared": 37,
+     "observed": 31
+    },
+    "hu": {
+     "declared": 16,
+     "observed": 16
+    },
+    "k": {
+     "declared": 8,
+     "observed": 8
+    },
+    "kp": {
+     "declared": 16,
+     "observed": 16
+    },
+    "kp.acc": {
+     "declared": 31,
+     "observed": 24
+    },
+    "logits": {
+     "declared": 31,
+     "observed": 22
+    },
+    "o": {
+     "declared": 16,
+     "observed": 16
+    },
+    "o.acc": {
+     "declared": 32,
+     "observed": 23
+    },
+    "q": {
+     "declared": 16,
+     "observed": 16
+    },
+    "qp": {
+     "declared": 16,
+     "observed": 16
+    },
+    "qp.acc": {
+     "declared": 31,
+     "observed": 24
+    },
+    "score": {
+     "declared": 27,
+     "observed": 22
+    },
+    "silu": {
+     "declared": 16,
+     "observed": 15
+    },
+    "sm.d": {
+     "declared": 36,
+     "observed": 21
+    },
+    "sm.e": {
+     "declared": 16,
+     "observed": 16
+    },
+    "sm.num": {
+     "declared": 40,
+     "observed": 31
+    },
+    "sm.p": {
+     "declared": 16,
+     "observed": 16
+    },
+    "sm.z": {
+     "declared": 25,
+     "observed": 22
+    },
+    "u": {
+     "declared": 16,
+     "observed": 16
+    },
+    "u.acc": {
+     "declared": 31,
+     "observed": 24
+    },
+    "v": {
+     "declared": 8,
+     "observed": 8
+    },
+    "v.acc": {
+     "declared": 31,
+     "observed": 23
+    },
+    "w2": {
+     "declared": 17,
+     "observed": 16
+    },
+    "w2.acc": {
+     "declared": 31,
+     "observed": 23
+    },
+    "wo": {
+     "declared": 17,
+     "observed": 14
+    },
+    "wo.acc": {
+     "declared": 31,
+     "observed": 24
+    },
+    "x0": {
+     "declared": 16,
+     "observed": 13
+    },
+    "xa": {
+     "declared": 16,
+     "observed": 16
+    },
+    "xf": {
+     "declared": 16,
+     "observed": 16
+    }
+   },
+   "greedy_text": "Once upon a time, there was a little girl named Lily. She loved to play with her toys and her friends. One day, Lily's mommy told her that she was going to the park with her mommy and daddy. Lily was very excited to see what was inside.<0x0A>Lily's mommy told her that she was always happy and she would always be careful with her toys. Lily was happy and went back to the park. She went to the park and saw a big, red ball. She was so happy and thanked her mommy for helping her.<0x0A>After a while, Lily's mommy told her that it was time to g"
+  }
+ ]
+}

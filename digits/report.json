@@ -1,0 +1,16 @@
+{
+ "test_images": 1000,
+ "train_images": 797,
+ "float_test_acc": 0.964,
+ "int_test_acc": 0.965,
+ "float_train_acc": 1.0,
+ "int_train_acc": 1.0,
+ "int_float_agree": 0.999,
+ "sw1": 6,
+ "sw2": 6,
+ "f_h": 12,
+ "f_o": 10,
+ "s1": 8,
+ "s2": 8,
+ "images_with_saturated_value": 0
+}

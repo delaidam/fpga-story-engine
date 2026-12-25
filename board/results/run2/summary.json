@@ -1,0 +1,87 @@
+{
+ "images_in_file": 1000,
+ "expected_cycles": 611,
+ "ping": {
+  "ok": true,
+  "id": "53444701",
+  "raw": "5a000153444701e0"
+ },
+ "recovery": {
+  "wrong_checksum_status": 1,
+  "wrong_checksum_reply_valid": true,
+  "cut_frame_reply_bytes": 0,
+  "after_recovery": {
+   "images": 10,
+   "images_with_mismatch": 0,
+   "frame": 0,
+   "status": 0,
+   "checksum": 0,
+   "pred": 0,
+   "hidden": 0,
+   "logits": 0,
+   "cycles": 0,
+   "cyc_min": 611,
+   "cyc_max": 611
+  },
+  "ok": true
+ },
+ "passes": {
+  "pass1": {
+   "images": 1000,
+   "images_with_mismatch": 0,
+   "frame": 0,
+   "status": 0,
+   "checksum": 0,
+   "pred": 0,
+   "hidden": 0,
+   "logits": 0,
+   "cycles": 0,
+   "cyc_min": 611,
+   "cyc_max": 611
+  },
+  "recovery": {
+   "images": 10,
+   "images_with_mismatch": 0,
+   "frame": 0,
+   "status": 0,
+   "checksum": 0,
+   "pred": 0,
+   "hidden": 0,
+   "logits": 0,
+   "cycles": 0,
+   "cyc_min": 611,
+   "cyc_max": 611
+  },
+  "pass2": {
+   "images": 1000,
+   "images_with_mismatch": 0,
+   "frame": 0,
+   "status": 0,
+   "checksum": 0,
+   "pred": 0,
+   "hidden": 0,
+   "logits": 0,
+   "cycles": 0,
+   "cyc_min": 611,
+   "cyc_max": 611
+  }
+ },
+ "control": {
+  "untouched": [],
+  "changed_pred": [
+   "pred"
+  ],
+  "changed_hidden": [
+   "hidden"
+  ],
+  "changed_logits": [
+   "logits"
+  ],
+  "changed_cycles": [
+   "cycles"
+  ],
+  "ok": true
+ },
+ "bytes_received_total": 182922,
+ "verdict": "PASS"
+}

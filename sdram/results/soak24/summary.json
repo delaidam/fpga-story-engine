@@ -1,0 +1,17 @@
+{
+ "phase": 6,
+ "hours_planned": 24.0,
+ "problems": [],
+ "link_errors": 0,
+ "polls": 119,
+ "max_gap_s": 60.037532329559326,
+ "started": "2026-12-24 11:36:13",
+ "elapsed_s": 7127.2608807086945,
+ "passes": 17894,
+ "passes_expected": 17894.074440018492,
+ "errors": 0,
+ "terabytes_each_way": 0.75052875776,
+ "stopped_early": true,
+ "ended": "2026-12-24 13:35:01",
+ "verdict": "PASS"
+}
